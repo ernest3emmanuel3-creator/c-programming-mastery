@@ -1,6 +1,15 @@
+# Personal practice
+/practice/
+
+# Compiled programs
 *.exe
 *.out
-program
-app
-lab[0-9]*/n >> ~/cwork/.gitignorelab[0-9]*
--f .gitingore.c
+*.o
+**/cc
+**/a.out
+
+# Temporary files
+**/temp.txt
+
+# Personal contact data
+**/contacts.txt
